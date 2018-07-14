@@ -50,8 +50,8 @@ To compile lunatik as a module and use GDB debug, we first need to clone this [r
   $(eval $(generic-package))
   ```
 
-2. open a terminal under `linux-kernel-module-cheat` directory and excute `./build`
+2. open a terminal under `linux-kernel-module-cheat` directory and execute `./configure && ./build`
 
-3. After building finishes, excute `./run`. Then in another shell, run: `./rungdb`
+3. After building finishes, execute `./run`. Then in another shell, run: `./rungdb`
 
   More detailed information about `rungdb`, please see https://github.com/cirosantilli/linux-kernel-module-cheat#2-gdb-step-debug
